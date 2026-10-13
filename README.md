@@ -9,6 +9,8 @@ The codes accompany the paper
 > *Analytical expansions and asymptotic inversion of the normal inverse Gaussian
 > cumulative distribution function* (submitted).
 
+A Maple code for the asymptotic inversion is also included in the repository.
+
 ## The problem
 
 For parameters α > 0, −α < β < α, μ real and δ > 0, the
